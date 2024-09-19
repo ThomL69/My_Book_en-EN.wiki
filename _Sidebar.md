@@ -6,4 +6,4 @@
 
 ### [ID3D Master Degree Project](https://github.com/ThomL69/My_Book_en-EN/wiki/ID3D-Master-Degree's-Project)
 
-### [GAMAGORA Master Degree Projects](https://github.com/ThomL69/My_Book_en-EN/wiki/)
+### [GAMAGORA Master Degree Projects](https://github.com/ThomL69/My_Book_en-EN/wiki/GAMAGORA-Master's-Degree's-Projects)
