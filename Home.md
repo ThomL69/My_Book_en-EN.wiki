@@ -4,6 +4,6 @@ In this portfolio, you will have the opportunity to view the various works I hav
 
 * [The Master 1 Computer Science projects](https://github.com/ThomL69/My_Book_en-EN/wiki/Master's-Projects-in-Computer-Science)
 
-* [The Deadalus Control game in Master 2 ID3D](https://github.com/ThomL69/My_Book_en-EN/wiki/)
+* [The Deadalus Control game in ID3D Master Degree](https://github.com/ThomL69/My_Book_en-EN/wiki/ID3D-Master-Degree's-Project)
 
-* [The various game projects in Master 2 GAMAGORA](https://github.com/ThomL69/My_Book_en-EN/wiki/)
+* [The various game projects in GAMAGORA Master Degree](https://github.com/ThomL69/My_Book_en-EN/wiki/)
