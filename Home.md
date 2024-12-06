@@ -3,4 +3,4 @@ during my university studies, as well as the work I've done at game jams.
 
 * [University Projects](https://github.com/ThomL69/My_Book_en-EN/wiki/University-projects)
 
-* [Game Jam Projects](https://github.com/ThomL69/My_Book_en-EN/wiki/)
+* [Game Jam Projects](https://github.com/ThomL69/My_Book_en-EN/wiki/Game-Jam-Projects)
