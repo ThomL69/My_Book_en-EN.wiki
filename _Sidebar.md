@@ -6,5 +6,5 @@
 * [ID3D Master's Degree Project](https://github.com/ThomL69/My_Book_en-EN/wiki/ID3D-Master's-Degree's-Project)
 * [GAMAGORA Master's Degree Projects](https://github.com/ThomL69/My_Book_en-EN/wiki/GAMAGORA-Master's-Degree's-Projects)
 
-### [Game Jam Projects]()
+### [Game Jam Projects](https://github.com/ThomL69/My_Book_en-EN/wiki/Game-Jam-Projects)
 * [Tumulte](https://github.com/ThomL69/My_Book_en-EN/wiki/Tumulte)
