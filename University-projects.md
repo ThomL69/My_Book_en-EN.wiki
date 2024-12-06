@@ -1,4 +1,4 @@
-In this portfolio, you will have the opportunity to view the various works I have completed during my university studies, as well as personal projects such as:
+In this section, you can view and look at the various projects I have carried out as part of a group or on my own during my university career, such as :
 
 * [The DUT Computer Science project](https://github.com/ThomL69/My_Book_en-EN/wiki/Tower-Defense-Project-of-the-DUT-Computer-Science)
 
